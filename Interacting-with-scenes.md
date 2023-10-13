@@ -2,8 +2,6 @@
 
 # Entities
 
-# GameUI
-
 ## Methods
 
 ## Signals
@@ -13,8 +11,6 @@
 ## How to use
 
 # InteractionArea
-
-# GameUI
 
 ## Methods
 
@@ -26,8 +22,6 @@
 
 # InventoryLink
 
-# GameUI
-
 ## Methods
 
 ## Signals
@@ -38,8 +32,6 @@
 
 # StaticCutceneInvoker
 
-# GameUI
-
 ## Methods
 
 ## Signals
@@ -49,8 +41,6 @@
 ## How to use
 
 # CustomCutceneInvoker
-
-# GameUI
 
 ## Methods
 

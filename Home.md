@@ -1,3 +1,5 @@
 # Welcome to the GodoLibur wiki!
 
-In here you will learn everything that there is to known for efficiently using this library, while also learning a little bit about the technical and philosophical decisions that were made when crafting this library. For now the library is still in development but hopefully in the near feature we can document everything the library has to offer, as well provide both text and videos to exemplify the usage of the nodes in this library.
+First of all, thank you for coming, we hope that the text we provide can empower you with a profound understanding of efficient utilization of our library. Within these pages, you will not only understand how to use GodoLibur, but also, we will delve into the technical and philosophical choices underpinning the development of this library.
+
+It is important to note that, as of now, GodoLibur and it's library is still in active development. Nevertheless, our commitment remains unwavering as we work diligently to document everything of the library's capabilities. Our goal is to provide you with an array of resources, including textual explanations and illustrative videos, to facilitate your mastery of the nodes within this library. Your journey begins here, and we are excited to have you on board.

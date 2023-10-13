@@ -8,7 +8,7 @@ Before you start creating your own campaings, you have to understand and know ho
 
 ## Properties
 
-### How to use
+## How to use
 
 # Creating Campaings
 
@@ -26,4 +26,4 @@ The logic behind the usage of this approach is to:
 
 ## Properties
 
-### How to use
+## How to use

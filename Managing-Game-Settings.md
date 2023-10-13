@@ -2,8 +2,6 @@
 
 # GameSettings
 
-# GameUI
-
 ## Methods
 
 ## Signals

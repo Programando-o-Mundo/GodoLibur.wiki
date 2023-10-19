@@ -101,6 +101,8 @@ Triggered when the function ```load_game``` ends its execution.
 
 ## Properties
 
+### current_campaing
+
 ```gdscript
 var current_campaing : Campaing
 ``` 

@@ -115,7 +115,7 @@ func _ready():
    var campaing = CampaingOverseer.current_campaing
 ``` 
 
-Obs.: Don't try to use ```get_tree().current_scene``` to get the ```Campaing``` node, because this property is now reserved to the **actual** current scene, which is the active scene in the ```SceneHandler``` node. For more information check our tutorial on **Handling Scenes**.
+Obs.: Don't try to use ```get_tree().current_scene``` to get the ```Campaing``` node, because this property is now reserved to the **actual** current scene, which is the active scene in the ```SceneHandler``` node. For more information check our tutorial on [Handling Scenes](https://github.com/Programando-o-Mundo/GodoLibur/wiki/Handling-Scenes).
 
 # Creating Campaings
 

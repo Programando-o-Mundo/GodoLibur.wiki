@@ -27,7 +27,7 @@ The **CampaingOverseer** is probably the best place to start, since is the one r
 
 ## Methods
 
-### func save_game(save_filename: String = "") -> Dictionary:
+### save_game
 ```gdscript
 func save_game(save_filename: String = "") -> Dictionary:
 ``` 
@@ -41,7 +41,7 @@ The method returns in the end, a dictionary containing every information of the 
 
 *obs.: the filename is only the name of the file, do not include the extension.*
 
-### func load_game(save_filename: String) -> void:
+### load_game
 ```gdscript
 func load_game(save_filename: String) -> void:
 ``` 
@@ -50,7 +50,7 @@ Load the game information located in the "file" specified in the "save_filename"
 
 When loading a game, be sure that the save exist, or you will get an error.
 
-### func start_campaing(campaing_path: String, player_information : Dictionary = {}) -> void:
+### start_campaing
 ```gdscript
 func start_campaing(campaing_path: String, player_information : Dictionary = {}) -> void:
 ``` 
@@ -59,7 +59,7 @@ Use this function to start your campaing at the specified "campaing_path", if th
 
 ## Signals
 
-### Signal campaing_changed()
+### campaing_changed()
 
 ```gdscript
 signal campaing_changed()
@@ -67,7 +67,7 @@ signal campaing_changed()
 
 Triggered when the ```current_campaing``` property is changed
 
-### Signal is_saving_campaing()
+### is_saving_campaing()
 
 ```gdscript
 signal is_saving_campaing()
@@ -75,7 +75,7 @@ signal is_saving_campaing()
 
 Triggered when the function ```save_game``` is called.
 
-### Signal saving_campaing_finished()
+### saving_campaing_finished()
 
 ```gdscript
 signal saving_campaing_finished()
@@ -83,7 +83,7 @@ signal saving_campaing_finished()
 
 Triggered when the function ```save_game``` ends its execution.
 
-### Signal is_loading_campaing()
+### is_loading_campaing()
 
 ```gdscript
 signal is_loading_campaing()
@@ -91,7 +91,7 @@ signal is_loading_campaing()
 
 Triggered when the function ```load_game``` is called.
 
-### Signal loading_campaing_finished()
+### loading_campaing_finished()
 
 ```gdscript
 signal loading_campaing_finished()

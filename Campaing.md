@@ -117,9 +117,20 @@ func _ready():
 
 Obs.: Don't try to use ```get_tree().current_scene``` to get the ```Campaing``` node, because this property is now reserved to the **actual** current scene, which is the active scene in the ```SceneHandler``` node. For more information check our tutorial on [Handling Scenes](https://github.com/Programando-o-Mundo/GodoLibur/wiki/Handling-Scenes).
 
+## How to use
+
+As stated before, the **CampaingOverseer** works as an AutoLoad, and it should remain as it is, since this is a very important node that needs to be working at all times. You will use this node in four instances:
+
+- Starting a new campaing
+- Loading a campaing
+- Saving campaing current state
+- Access current campaing state
+
+Ok, so let's create now some Campaings!
+
 # Creating Campaings
 
-As already stated, if you are going to start the production of the Scenes of your game, you have to start with the **Campaing** node. The Campaing Node is the starting line of every game made with this plugin, and essentially dictates the main features present in a Campaing of your game, since you can have multiple campaings in the same game, with different functionalities.
+As already stated, if you are going to start the production of the scenes of your game, you have to start with the **Campaing** node. The Campaing Node is the starting line of every game made with this plugin, and essentially dictates the main features present in a Campaing of your game, since you can have multiple campaings in the same game, with different functionalities.
 
 The logic behind the usage of this approach is to:
 
@@ -132,8 +143,11 @@ The logic behind the usage of this approach is to:
 
 ## Signals
 
-```
+```gdscript
 signal campaing_ready()
+```
+
+```gdscript
 signal paused_status_changed(status)
 ```
 

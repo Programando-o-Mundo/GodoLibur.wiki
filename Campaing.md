@@ -27,33 +27,10 @@ The **CampaingOverseer** is probably the best place to start, since is the one r
 
 ## Methods
 
-```gdscript
-func save_game(filename: String = "") -> Dictionary:
-func load_game(filename: String) -> void:
-func start_campaing(campaing_path: String, player_information : Dictionary = {}) -> void:
-``` 
-
-## Signals
-
-```gdscript
-signal campaing_changed()
-
-signal saving_campaing()
-signal saving_campaing_finished()
-
-signal loading_campaing()
-signal loading_campaing_finished()
-``` 
-
-## Properties
-
-```gdscript
-var current_campaing : Campaing
-``` 
-
-## How to use
-
 ### func save_game(save_filename: String = "") -> Dictionary:
+```gdscript
+func save_game(save_filename: String = "") -> Dictionary:
+``` 
 
 As it's name suggests, this function is responsible for saving the progress of any ongoing campaings during game time. It has an optional
 argument "save_filename". If "save_filename" is specified, then the game is saved on a file with the name that it was specified.
@@ -65,14 +42,78 @@ The method returns in the end, a dictionary containing every information of the 
 *obs.: the filename is only the name of the file, do not include the extension.*
 
 ### func load_game(save_filename: String) -> void:
+```gdscript
+func load_game(save_filename: String) -> void:
+``` 
 
 Load the game information located in the "file" specified in the "save_filename" argument. Just like when saving the game, only provide the filename excluding the extension.
 
 When loading a game, be sure that the save exist, or you will get an error.
 
 ### func start_campaing(campaing_path: String, player_information : Dictionary = {}) -> void:
+```gdscript
+func start_campaing(campaing_path: String, player_information : Dictionary = {}) -> void:
+``` 
 
 Use this function to start your campaing at the specified "campaing_path", if there is any previous recorded player information on different screens, then pass this information as the "player_information" argument.
+
+## Signals
+
+### Signal campaing_changed()
+
+```gdscript
+signal campaing_changed()
+```
+
+Triggered when the ```current_campaing``` property is changed
+
+### Signal is_saving_campaing()
+
+```gdscript
+signal is_saving_campaing()
+```
+
+Triggered when the function ```save_game``` is called.
+
+### Signal saving_campaing_finished()
+
+```gdscript
+signal saving_campaing_finished()
+```
+
+Triggered when the function ```save_game``` ends its execution.
+
+### Signal is_loading_campaing()
+
+```gdscript
+signal is_loading_campaing()
+```
+
+Triggered when the function ```load_game``` is called.
+
+### Signal loading_campaing_finished()
+
+```gdscript
+signal loading_campaing_finished()
+``` 
+
+Triggered when the function ```load_game``` ends its execution.
+
+## Properties
+
+```gdscript
+var current_campaing : Campaing
+``` 
+
+This property as it's name implies, holds the current ongoing campaing. If during the game, you want code to retrieve the campaing and it's information, you should do this by getting this property, like this:
+
+```gdscript
+
+func _ready():
+   var campaing = CampaingOverseer.current_campaing
+``` 
+
+Obs.: Don't try to use ```get_tree().current_scene``` to get the ```Campaing``` node, because this property is now reserved to the **actual** current scene, which is the active scene in the ```SceneHandler``` node. For more information check our tutorial on **Handling Scenes**.
 
 # Creating Campaings
 
@@ -90,7 +131,7 @@ The logic behind the usage of this approach is to:
 ## Signals
 
 ```
-signal campaing_changed()
+signal campaing_ready()
 signal paused_status_changed(status)
 ```
 

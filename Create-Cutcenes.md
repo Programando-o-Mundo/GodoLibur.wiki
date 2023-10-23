@@ -6,13 +6,27 @@ Cutcenes are scripted sequences of actions that occur during gameplay. There are
 
 In this first part, we are going to talk about a group of nodes, from a category called the "OverlayCutcene2D" nodes, meaning, that they are generally just **Control** nodes in Godot, that occupies the entire screen in the **GameUI** and show the player crucial information for him to see.
 
-We are not going to use this class directly, since it is just an abstract. You instead focus on extending from the classes that already implement most features you are going to need, which are the "Static Cutcene" and the "Custom Cutcene".
+We are not going to use this class directly, since it is just an abstract. You instead focus on using/extending from the classes that already implement most features you are going to need, which are the "Static Cutcene" and the "Custom Cutcene".
 
 # Static Cutcene
 
 As it's name suggest, this node is responsible for creating cutcenes where there is only a single image. This is the most simple implementation of a cutcene. But if you need a little bit more, you can try by adding custom scripting to the cutcene with the **CutceneScript** class. For more details, take a look down below.
 
 ## Methods
+
+### play_cutcene
+```gdscript
+func play_cutcene(cutcene_texture: CompressedTexture2D = null, script: GDScript = cutcene_script) -> void:
+``` 
+
+Play a static cutcene, show the **cutcene_texture** as an overlay during the event and use the specified **script** to guide the events happening in the cutcene.
+
+### hide_cutcene
+```gdscript
+func hide_cutcene() -> void:
+``` 
+Hide the current on_going cutcene. In normal circumstances, you don't actually call this function, the function itself will be called when the cutcene ended. But in case you want to force the action of exiting the cutcene, you can do that, by calling this function.
+
 
 ## Signals
 
